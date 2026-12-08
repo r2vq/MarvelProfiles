@@ -1,0 +1,70 @@
+{
+  "abilities": {
+    "melee": {
+      "ability": 0,
+      "defense": 9,
+      "noncombat": 0
+    },
+    "agility": {
+      "ability": 2,
+      "defense": 11,
+      "noncombat": 2
+    },
+    "resilience": {
+      "ability": 2,
+      "defense": 12,
+      "noncombat": 2
+    },
+    "vigilance": {
+      "ability": 4,
+      "defense": 14,
+      "noncombat": 4
+    },
+    "ego": {
+      "ability": 5,
+      "defense": 15,
+      "noncombat": 5
+    },
+    "logic": {
+      "ability": 7,
+      "defense": 17,
+      "noncombat": 9
+    }
+  },
+  "color": 2067276,
+  "damage": {
+    "melee": {
+      "multiplier": 4,
+      "ability": 0
+    },
+    "agility": {
+      "multiplier": 4,
+      "ability": 2
+    },
+    "ego": {
+      "multiplier": 4,
+      "ability": 5
+    },
+    "logic": {
+      "multiplier": 6,
+      "ability": 7
+    }
+  },
+  "damageReduction": 2,
+  "focus": 120,
+  "health": 60,
+  "initiative": {
+    "value": 3,
+    "edge": false
+  },
+  "karma": 0,
+  "name": "M.O.D.O.K.",
+  "photoUrl": "https://r2vq.github.io/MarvelProfiles/img/MODOK-001.avif",
+  "powers": ["Brilliance 1", "Brilliance 2", "Command", "Elemental Blast (Energy)", "Elemental Burst (Energy)", "Flight 1", "Orders", "Telekinetic Attack", "Telekinetic Barrier", "Telekinetic Grab", "Telekinetic Manipulation", "Telekinetic Protection 1", "Telekinetic Protection 2", "Telekinetic Sphere", "Telekinetic Link", "Uncanny 1", "Uncanny 2"],
+  "rank": 4,
+  "secretIdentity": "George Tarleton",
+  "speed": { "Run": 6, "Climb": 3, "Swim": 3, "Flight": 24 },
+  "tags": ["Backup", "Extreme Appearance", "Hunted", "Lab Access", "Public Identity", "Villainous"],
+  "theme": "theme-bulwark",
+  "traits": ["Big", "Bloodthirsty", "Eidetic Memory", "Extraordinary Origin", "Inventor", "Scientific Expertise", "Tech Reliance", "Weird"]
+}
