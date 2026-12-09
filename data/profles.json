@@ -8,6 +8,10 @@
         "file": "profile-aim-agent.json"
     },
     {
+        "name": "Arnim Zola",
+        "file": "profile-zola.json"
+    },
+    {
         "name": "Barricade",
         "file": "profile-barricade.json"
     },
