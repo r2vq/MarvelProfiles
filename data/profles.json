@@ -44,6 +44,10 @@
         "file": "profile-doctor-strange.json"
     },
     {
+        "name": "Doombot",
+        "file": "profile-doombot.json"
+    },
+    {
         "name": "Ensign Dan",
         "file": "profile-dan.json"
     },

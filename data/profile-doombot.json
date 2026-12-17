@@ -1,0 +1,70 @@
+{
+  "abilities": {
+    "melee": {
+      "ability": 2,
+      "defense": 12,
+      "noncombat": 3
+    },
+    "agility": {
+      "ability": 2,
+      "defense": 12,
+      "noncombat": 2
+    },
+    "resilience": {
+      "ability": 3,
+      "defense": 13,
+      "noncombat": 3
+    },
+    "vigilance": {
+      "ability": 3,
+      "defense": 13,
+      "noncombat": 3
+    },
+    "ego": {
+      "ability": 3,
+      "defense": 13,
+      "noncombat": 4
+    },
+    "logic": {
+      "ability": 3,
+      "defense": 13,
+      "noncombat": 4
+    }
+  },
+  "color": 2067276,
+  "damage": {
+    "melee": {
+      "multiplier": 4,
+      "ability": 2
+    },
+    "agility": {
+      "multiplier": 3,
+      "ability": 2
+    },
+    "ego": {
+      "multiplier": 4,
+      "ability": 3
+    },
+    "logic": {
+      "multiplier": 4,
+      "ability": 3
+    }
+  },
+  "damageReduction": 2,
+  "focus": 120,
+  "health": 90,
+  "initiative": {
+    "value": 3,
+    "edge": true
+  },
+  "karma": 0,
+  "name": "Doctor Doom",
+  "photoUrl": "https://r2vq.github.io/MarvelProfiles/img/Doctor_Doom-001.avif",
+  "powers": ["Attack Stance", "Brilliance 1", "Defense Stance", "Discipline 1", "Elemental Barrier", "Elemental Blast", "Elemental Burst", "Flight 1", "Mighty 1", "Sturdy 1", "Sturdy 2", "Uncanny 1"],
+  "rank": 5,
+  "secretIdentity": "Varies",
+  "speed": { "Run": 5, "Climb": 3, "Swim": 3, "Flight": 15 },
+  "tags": ["A.I.", "Extreme Appearance", "Linguist", "Public Identity", "Villainous"],
+  "theme": "theme-vael",
+  "traits": ["Battle Ready", "Combat Expert", "Connections", "Font of Information", "Presence", "Situational Awareness", "Tech Reliance"]
+}
